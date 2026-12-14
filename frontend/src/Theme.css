@@ -1,0 +1,299 @@
+
+/* =========================================
+   SKILLTRACE - GLOBAL DARK THEME
+========================================= */
+
+html[data-theme="dark"] body {
+  color: #DCEBFA;
+  background: #101D2E;
+}
+
+html[data-theme="dark"] .app-container {
+  color: #DCEBFA;
+  background: #101D2E;
+}
+
+html[data-theme="dark"] .main-content,
+html[data-theme="dark"] .main-page {
+  color: #DCEBFA;
+  background: #101D2E;
+}
+
+html[data-theme="dark"] .sidebar {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #293F59;
+}
+
+html[data-theme="dark"] .sidebar-logo h2,
+html[data-theme="dark"] .sidebar-profile strong {
+  color: #EFF6FF;
+}
+
+html[data-theme="dark"] .sidebar-logo span,
+html[data-theme="dark"] .sidebar-profile span,
+html[data-theme="dark"] .menu-heading {
+  color: #9CB4CF;
+}
+
+html[data-theme="dark"] .menu-item {
+  color: #B7CBE0;
+}
+
+html[data-theme="dark"] .menu-item:hover,
+html[data-theme="dark"] .menu-item.active {
+  color: #FFFFFF;
+  background: #294A6D;
+}
+
+html[data-theme="dark"] .top-navbar {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #293F59;
+}
+
+html[data-theme="dark"] .breadcrumb span {
+  color: #9CB4CF;
+}
+
+html[data-theme="dark"] .breadcrumb strong {
+  color: #EFF6FF;
+}
+
+html[data-theme="dark"] .notification-button,
+html[data-theme="dark"] .mobile-menu,
+html[data-theme="dark"] .mobile-close {
+  color: #DCEBFA;
+}
+
+html[data-theme="dark"] .notification-button:hover,
+html[data-theme="dark"] .mobile-menu:hover {
+  background: #294A6D;
+}
+
+html[data-theme="dark"] .main-page h1,
+html[data-theme="dark"] .main-page h2,
+html[data-theme="dark"] .main-page h3,
+html[data-theme="dark"] .main-page h4 {
+  color: #EAF3FD;
+}
+
+html[data-theme="dark"] .main-page p,
+html[data-theme="dark"] .main-page small,
+html[data-theme="dark"] .main-page label {
+  color: #A9BED5;
+}
+
+/* Common cards and sections */
+
+html[data-theme="dark"] .main-page [class*="card"],
+html[data-theme="dark"] .main-page [class*="section"],
+html[data-theme="dark"] .main-page [class*="panel"],
+html[data-theme="dark"] .main-page [class*="container"] {
+  border-color: #2B425C;
+}
+
+html[data-theme="dark"] .main-page [class*="card"],
+html[data-theme="dark"] .main-page [class*="section"],
+html[data-theme="dark"] .main-page [class*="panel"] {
+  color: #DCEBFA;
+  background-color: #17283D;
+}
+
+/* Dashboard */
+
+html[data-theme="dark"] .welcome-card,
+html[data-theme="dark"] .dashboard-welcome,
+html[data-theme="dark"] .stat-card,
+html[data-theme="dark"] .dashboard-stat-card,
+html[data-theme="dark"] .activity-card,
+html[data-theme="dark"] .skill-card {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+/* Assessment */
+
+html[data-theme="dark"] .assessment-page,
+html[data-theme="dark"] .assessment-container {
+  color: #DCEBFA;
+}
+
+html[data-theme="dark"] .assessment-card,
+html[data-theme="dark"] .question-card,
+html[data-theme="dark"] .assessment-result,
+html[data-theme="dark"] .assessment-option {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+html[data-theme="dark"] .assessment-option:hover {
+  background: #203B59;
+}
+
+/* Skills and learning paths */
+
+html[data-theme="dark"] .skills-page,
+html[data-theme="dark"] .learning-paths-page,
+html[data-theme="dark"] .progress-page {
+  color: #DCEBFA;
+}
+
+html[data-theme="dark"] .skill-card,
+html[data-theme="dark"] .learning-path-card,
+html[data-theme="dark"] .path-card,
+html[data-theme="dark"] .path-details,
+html[data-theme="dark"] .progress-card {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+/* Forms and inputs */
+
+html[data-theme="dark"] .main-page input:not([type="checkbox"]),
+html[data-theme="dark"] .main-page select,
+html[data-theme="dark"] .main-page textarea {
+  color: #EAF3FD;
+  background: #20344B;
+  border-color: #38536F;
+}
+
+html[data-theme="dark"] .main-page input::placeholder,
+html[data-theme="dark"] .main-page textarea::placeholder {
+  color: #8EA7C1;
+}
+
+html[data-theme="dark"] .main-page select option {
+  color: #EAF3FD;
+  background: #20344B;
+}
+
+/* Notifications */
+
+html[data-theme="dark"] .notification-item,
+html[data-theme="dark"] .notification-card {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+/* Profile and settings */
+
+html[data-theme="dark"] .profile-card,
+html[data-theme="dark"] .profile-section,
+html[data-theme="dark"] .settings-section {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+html[data-theme="dark"] .settings-heading h1,
+html[data-theme="dark"] .settings-section-heading h2,
+html[data-theme="dark"] .settings-option-info h3 {
+  color: #EAF3FD;
+}
+
+html[data-theme="dark"] .settings-heading p,
+html[data-theme="dark"] .settings-section-heading p,
+html[data-theme="dark"] .settings-option-info p,
+html[data-theme="dark"] .settings-note {
+  color: #A9BED5;
+}
+
+html[data-theme="dark"] .settings-option {
+  border-color: #2B425C;
+}
+
+html[data-theme="dark"] .settings-theme-card {
+  color: #DCEBFA;
+  background: #20344B;
+  border-color: #38536F;
+}
+
+html[data-theme="dark"] .settings-theme-card.selected {
+  background: #294A6D;
+  border-color: #528FD0;
+}
+
+html[data-theme="dark"] .settings-theme-selected {
+  color: #DCEBFA;
+  background: #294A6D;
+}
+
+html[data-theme="dark"] .settings-time-input {
+  color: #EAF3FD;
+  background: #20344B;
+  border-color: #38536F;
+}
+
+html[data-theme="dark"] .settings-privacy-info {
+  background: #20344B;
+}
+
+html[data-theme="dark"] .settings-privacy-info p {
+  color: #B7CBE0;
+}
+
+html[data-theme="dark"] .settings-success-message {
+  color: #DCEBFA;
+  background: #203B59;
+  border-color: #38536F;
+}
+
+html[data-theme="dark"] .settings-reset-button {
+  color: #DCEBFA;
+  background: #20344B;
+  border-color: #38536F;
+}
+
+html[data-theme="dark"] .settings-reset-button:hover {
+  background: #294A6D;
+}
+
+/* AI Assistant and Help */
+
+html[data-theme="dark"] .chat-container,
+html[data-theme="dark"] .chat-message,
+html[data-theme="dark"] .assistant-card,
+html[data-theme="dark"] .faq-item,
+html[data-theme="dark"] .help-card {
+  color: #DCEBFA;
+  background: #17283D;
+  border-color: #2B425C;
+}
+
+/* Tables and dividers */
+
+html[data-theme="dark"] .main-page table,
+html[data-theme="dark"] .main-page th,
+html[data-theme="dark"] .main-page td {
+  color: #DCEBFA;
+  border-color: #2B425C;
+}
+
+html[data-theme="dark"] .main-page hr {
+  border-color: #2B425C;
+}
+
+/* Links and secondary text */
+
+html[data-theme="dark"] .main-page a {
+  color: #83B8ED;
+}
+
+/* Scrollbar */
+
+html[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: #17283D;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #38536F;
+}
+
+html[data-theme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #528FD0;
+}

@@ -1,0 +1,475 @@
+
+.dashboard-page {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 0 35px;
+  color: #17365D;
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 30px;
+  margin-bottom: 25px;
+  border: 1px solid #DCE9F7;
+  border-radius: 20px;
+  background: linear-gradient(115deg, #FFFFFF, #EAF4FE);
+  box-shadow: 0 8px 25px rgba(36, 79, 133, 0.06);
+}
+
+.dashboard-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #3478BD;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  margin-bottom: 12px;
+}
+
+.dashboard-welcome h1 {
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+  margin-bottom: 9px;
+}
+
+.dashboard-welcome p {
+  color: #7187A2;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.dashboard-welcome-icon {
+  width: 68px;
+  height: 68px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #3478BD;
+  background: #DCEBFA;
+  border-radius: 20px;
+}
+
+.dashboard-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.dashboard-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  padding: 19px 16px;
+  border: 1px solid #E0EBF7;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 18px rgba(36, 79, 133, 0.04);
+}
+
+.dashboard-stat-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+}
+
+.dashboard-stat-icon.blue {
+  color: #3478BD;
+  background: #E5F1FD;
+}
+
+.dashboard-stat-icon.light {
+  color: #528FD0;
+  background: #EDF5FD;
+}
+
+.dashboard-stat-icon.navy {
+  color: #244F85;
+  background: #DCEBFA;
+}
+
+.dashboard-stat-icon.pale {
+  color: #528FD0;
+  background: #F0F6FD;
+}
+
+.dashboard-stat-card span {
+  display: block;
+  color: #7187A2;
+  font-size: 10px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.dashboard-stat-card h2 {
+  color: #17365D;
+  font-size: 23px;
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.dashboard-stat-card p {
+  color: #91A3B9;
+  font-size: 10px;
+}
+
+.dashboard-section {
+  margin-bottom: 30px;
+}
+
+.dashboard-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.dashboard-section-heading h2 {
+  color: #17365D;
+  font-size: 17px;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.dashboard-section-heading p {
+  color: #879AB0;
+  font-size: 11px;
+}
+
+.dashboard-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #3478BD;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.dashboard-skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.dashboard-skill-card {
+  padding: 21px;
+  border: 1px solid #E0EBF7;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.9);
+  box-shadow: 0 5px 18px rgba(36, 79, 133, 0.04);
+  transition: 0.2s ease;
+}
+
+.dashboard-skill-card:hover {
+  transform: translateY(-3px);
+  border-color: #A8C9EC;
+  box-shadow: 0 9px 23px rgba(36, 79, 133, 0.09);
+}
+
+.dashboard-skill-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.dashboard-skill-icon {
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #EAF3FD;
+  font-size: 22px;
+}
+
+.dashboard-skill-level {
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: #EDF5FD;
+  color: #3478BD;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.dashboard-skill-card h3 {
+  color: #17365D;
+  font-size: 14px;
+  font-weight: 800;
+  margin-bottom: 17px;
+}
+
+.dashboard-skill-progress-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.dashboard-skill-progress-info span {
+  color: #879AB0;
+  font-size: 10px;
+}
+
+.dashboard-skill-progress-info strong {
+  color: #3478BD;
+  font-size: 12px;
+}
+
+.dashboard-progress-track {
+  height: 7px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #EAF1F9;
+}
+
+.dashboard-progress-fill {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #3478BD, #83B6E7);
+  transition: width 0.4s ease;
+}
+
+.dashboard-note {
+  margin-top: 12px;
+  color: #91A3B9;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.dashboard-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+.dashboard-activity-card {
+  min-width: 0;
+  padding: 23px;
+  border: 1px solid #E0EBF7;
+  border-radius: 18px;
+  background: #FFFFFF;
+  box-shadow: 0 5px 18px rgba(36, 79, 133, 0.04);
+}
+
+.dashboard-activity-card .dashboard-section-heading > svg {
+  color: #528FD0;
+}
+
+.dashboard-activity-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-activity-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #EDF2F8;
+}
+
+.dashboard-activity-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard-activity-icon {
+  width: 37px;
+  height: 37px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  background: #EAF3FD;
+  color: #3478BD;
+}
+
+.dashboard-activity-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.dashboard-activity-details h4 {
+  color: #244F85;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.dashboard-activity-details span {
+  color: #91A3B9;
+  font-size: 10px;
+}
+
+.dashboard-activity-score {
+  color: #3478BD;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.dashboard-empty-state {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #8AA4BF;
+  padding: 20px;
+}
+
+.dashboard-empty-state svg {
+  margin-bottom: 12px;
+}
+
+.dashboard-empty-state h3 {
+  color: #244F85;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.dashboard-empty-state p {
+  max-width: 240px;
+  color: #91A3B9;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.dashboard-ai-card {
+  position: relative;
+  overflow: hidden;
+  padding: 25px;
+  border: 1px solid #C9DFF4;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #EAF4FE, #FFFFFF);
+  box-shadow: 0 7px 22px rgba(36, 79, 133, 0.06);
+}
+
+.dashboard-ai-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 17px;
+  border-radius: 14px;
+  background: #D6E9FC;
+  color: #3478BD;
+}
+
+.dashboard-ai-label {
+  display: block;
+  color: #528FD0;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.dashboard-ai-card h2 {
+  color: #17365D;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.dashboard-ai-card > p {
+  color: #7187A2;
+  font-size: 11px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.dashboard-ai-feature {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 12px;
+  color: #3478BD;
+}
+
+.dashboard-ai-feature span {
+  color: #456787;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.dashboard-ai-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 22px;
+  padding-top: 16px;
+  border-top: 1px solid #D9E8F7;
+  color: #3478BD;
+}
+
+.dashboard-ai-footer span {
+  font-size: 11px;
+  font-weight: 800;
+}
+
+/* Responsive */
+
+@media (max-width: 1100px) {
+  .dashboard-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard-welcome {
+    padding: 22px;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 22px;
+  }
+
+  .dashboard-skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dashboard-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-welcome-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .dashboard-stat-card {
+    padding: 15px;
+  }
+
+  .dashboard-activity-card,
+  .dashboard-ai-card {
+    padding: 18px;
+  }
+}
